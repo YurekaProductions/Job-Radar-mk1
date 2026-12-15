@@ -1,0 +1,33 @@
+organizations:
+  - name: BlueRibbon Coalition
+    url: https://blueribboncoalition.org/careers/
+    extra_urls:
+      - https://blueribboncoalition.org/careers/clerkship-program/
+  - name: Strong Towns
+    url: https://www.strongtowns.org/employment
+  - name: Western Landowners Alliance
+    url: https://westernlandowners.org/job-board/wla-jobs/
+  - name: Property and Environment Research Center (PERC)
+    url: https://www.perc.org/careers/
+    extra_urls:
+      - https://www.perc.org/careers/internship-program/
+  - name: Canon Press
+    url: https://canonpress.com/pages/careers
+  - name: Idaho Department of Fish and Game
+    url: https://idfg.idaho.gov/job
+  - name: Kaniksu Land Trust
+    url: https://www.kaniksu.org/careers
+  - name: Bjorkman Media Co
+    url: https://bjorkmanmediaco.com/
+    extra_urls:
+      - https://bjorkmanmediaco.com/contact/
+  - name: Utah Open Lands
+    url: https://www.utahopenlands.org/
+    extra_urls:
+      - https://www.utahopenlands.org/_files/ugd/1828e8_48af326ed11a49e5ae877ea6f05f033a.pdf
+  - name: Frontier Institute
+    url: https://frontierinstitute.org/about/jobs/
+  - name: Overland Journal
+    url: https://overlandjournal.com/pages/masthead-and-staff
+    extra_urls:
+      - https://overlandjournal.com/pages/write-for-us
