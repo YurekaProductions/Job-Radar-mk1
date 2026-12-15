@@ -147,10 +147,10 @@ def main():
     all_items = {**known, **discovered}
     now = datetime.now(timezone.utc)
     fg = FeedGenerator()
-    fg.id("https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/feed.xml")
+    fg.id("https://YurekaProductions.github.io/Job-Radar-mk1/feed.xml")
     fg.title("Organization Job Radar")
     fg.subtitle("Daily job and opportunity postings from selected organizations")
-    fg.link(href="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/", rel="alternate")
+    fg.link(href="https://YurekaProductions.github.io/Job-Radar-mk1/", rel="alternate")
     fg.language("en-us")
     fg.updated(now)
 
