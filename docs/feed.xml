@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:22:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:28:40 +0000</lastBuildDate>
     <item>
       <title>BlueRibbon Coalition: Brass Legal Center Clerkship Program</title>
       <link>https://blueribboncoalition.org/careers/</link>
@@ -198,13 +198,6 @@
       <pubDate>Tue, 15 Dec 2026 03:08:43 +0000</pubDate>
     </item>
     <item>
-      <title>Idaho Department of Fish and Game: Fisheries Technician - Idaho Steelhead Monitoring and Evaluation Study</title>
-      <link>https://idfg.idaho.gov/job/163390</link>
-      <description>Lewiston | 11/23/2026 - 12/15/2026&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Idaho Department of Fish and Game&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://idfg.idaho.gov/job'&gt;https://idfg.idaho.gov/job&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">4bc8cbcfaa929c1b1d0eef4b90778982066057285218fb48f40df03a0442f643</guid>
-      <pubDate>Tue, 15 Dec 2026 03:08:43 +0000</pubDate>
-    </item>
-    <item>
       <title>Idaho Department of Fish and Game: Fisheries Technician</title>
       <link>https://idfg.idaho.gov/job/163381</link>
       <description>Lewiston | 11/19/2026 - Until Filled&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Idaho Department of Fish and Game&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://idfg.idaho.gov/job'&gt;https://idfg.idaho.gov/job&lt;/a&gt;&lt;/p&gt;</description>
@@ -294,6 +287,13 @@
       <description>Masthead and Staff&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Overland Journal&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://overlandjournal.com/pages/write-for-us'&gt;https://overlandjournal.com/pages/write-for-us&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">241809cf2fa3ef7dee6037e31fedfd7fbd78afc231ddf1634ebc208365622449</guid>
       <pubDate>Tue, 15 Dec 2026 03:09:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Frontier Institute: Staff</title>
+      <link>https://frontierinstitute.org/about/?team-filter=staff#team/</link>
+      <description>Staff&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Frontier Institute&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://frontierinstitute.org/about/jobs/'&gt;https://frontierinstitute.org/about/jobs/&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">44f71816c8d5529797c6916873896730652a84c63191fc7ccc91f9b430a5cb33</guid>
+      <pubDate>Wed, 16 Dec 2026 15:28:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
