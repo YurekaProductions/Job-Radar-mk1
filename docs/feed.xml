@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:34:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:35:00 +0000</lastBuildDate>
     <item>
       <title>BlueRibbon Coalition: Brass Legal Center Clerkship Program</title>
       <link>https://blueribboncoalition.org/careers/</link>
@@ -58,20 +58,6 @@
       <pubDate>Tue, 15 Dec 2026 03:08:39 +0000</pubDate>
     </item>
     <item>
-      <title>Western Landowners Alliance: Find or Post a Ranch Job</title>
-      <link>https://westernlandowners.org/job-board/</link>
-      <description>Find or Post a Ranch Job&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Western Landowners Alliance&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://westernlandowners.org/job-board/wla-jobs/'&gt;https://westernlandowners.org/job-board/wla-jobs/&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">dffc1b1a023061761bf6d84609126d91c123c7fc3c8f90205b3eca61f217e52d</guid>
-      <pubDate>Tue, 15 Dec 2026 03:08:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Western Landowners Alliance: Ranch Job Board</title>
-      <link>https://westernlandowners.org/post-a-job/</link>
-      <description>Ranch Job Board&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Western Landowners Alliance&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://westernlandowners.org/job-board/wla-jobs/'&gt;https://westernlandowners.org/job-board/wla-jobs/&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">bdd48009b009b4e4c786b7262f96c32b6a9f545879c6b18e217861ce0f3079ac</guid>
-      <pubDate>Tue, 15 Dec 2026 03:08:40 +0000</pubDate>
-    </item>
-    <item>
       <title>Property and Environment Research Center (PERC): Careers</title>
       <link>https://www.perc.org/careers/</link>
       <description>Careers&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Property and Environment Research Center (PERC)&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://www.perc.org/careers/internship-program/'&gt;https://www.perc.org/careers/internship-program/&lt;/a&gt;&lt;/p&gt;</description>
@@ -104,13 +90,6 @@
       <link>https://idfg.idaho.gov/job?order=title&amp;sort=asc</link>
       <description>Location | Application Period Sort ascending&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Idaho Department of Fish and Game&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://idfg.idaho.gov/job'&gt;https://idfg.idaho.gov/job&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">157f6190b7f5cf00c949bc61c0a990481f022786a08c662befad4a532bf100cb</guid>
-      <pubDate>Tue, 15 Dec 2026 03:08:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Idaho Department of Fish and Game: Regional Wildlife Biologist - Population (Grizzly Bear)</title>
-      <link>https://idfg.idaho.gov/job/163434</link>
-      <description>Idaho Falls | 12/08/2026 - 12/22/2026&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Idaho Department of Fish and Game&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://idfg.idaho.gov/job'&gt;https://idfg.idaho.gov/job&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">78457a948a14deea7ea2801c62acea5b1e2d5b5f300683d8468ad4c18626aabe</guid>
       <pubDate>Tue, 15 Dec 2026 03:08:43 +0000</pubDate>
     </item>
     <item>
@@ -343,6 +322,34 @@
       <description>Nampa | 12/16/2026 - 01/15/2027&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Idaho Department of Fish and Game&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://idfg.idaho.gov/job'&gt;https://idfg.idaho.gov/job&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">8a29ded3692d9e8975bc4ad4f62e4a4ffcb007268c3e695a6718ffde3301ba4c</guid>
       <pubDate>Tue, 22 Dec 2026 15:33:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Idaho Department of Fish and Game: Wildlife Technician - Northern Idaho Ground Squirrel and Native Freshwater Mussel Projects</title>
+      <link>https://idfg.idaho.gov/job/163498</link>
+      <description>McCall | 12/22/2026 - 02/01/2027&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Idaho Department of Fish and Game&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://idfg.idaho.gov/job'&gt;https://idfg.idaho.gov/job&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">98a08433ee5e013f1ee086dad861320852c1421c9738ff31dbb821f4e1ab9a00</guid>
+      <pubDate>Wed, 23 Dec 2026 15:34:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Idaho Department of Fish and Game: Seasonal Wildlife Habitat Technicians (2)</title>
+      <link>https://idfg.idaho.gov/job/163497</link>
+      <description>Jerome | 12/22/2026 - 02/01/2027&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Idaho Department of Fish and Game&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://idfg.idaho.gov/job'&gt;https://idfg.idaho.gov/job&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">4523dc5699c272b5048f2d0836dcde1219c1afb49dc4bae047a904d5e41a461f</guid>
+      <pubDate>Wed, 23 Dec 2026 15:34:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Idaho Department of Fish and Game: Fishery Technician (3 benefited positions)</title>
+      <link>https://idfg.idaho.gov/job/163495</link>
+      <description>Nampa | 12/22/2026 - 01/22/2027&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Idaho Department of Fish and Game&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://idfg.idaho.gov/job'&gt;https://idfg.idaho.gov/job&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">6e995c419fa8eb153f719b9b76dd76f970b3d0312052c886f5cf2aad2addd36e</guid>
+      <pubDate>Wed, 23 Dec 2026 15:34:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Idaho Department of Fish and Game: Fishery Technician (White Sturgeon)</title>
+      <link>https://idfg.idaho.gov/job/163494</link>
+      <description>Naples | 12/22/2026 - Until Filled&lt;p&gt;&lt;strong&gt;Organization:&lt;/strong&gt; Idaho Department of Fish and Game&lt;br&gt;&lt;strong&gt;Source page:&lt;/strong&gt; &lt;a href='https://idfg.idaho.gov/job'&gt;https://idfg.idaho.gov/job&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">7318545c61c536d65a8ee0e82634de3ce6fad763740d3cae1b9ea2cdc91dcb69</guid>
+      <pubDate>Wed, 23 Dec 2026 15:34:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
